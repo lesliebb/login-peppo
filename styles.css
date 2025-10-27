@@ -1,0 +1,200 @@
+/* ------------------------------------------- */
+/* 1. Reset Básico y Fuente */
+/* ------------------------------------------- */
+* {
+    /* MODELO DE CAJA: Aplicación de border-box */
+    /* Establece el modelo de caja alternativo para que el padding y border 
+       se incluyan dentro del width y height definidos, haciendo el layout más predecible. */
+    box-sizing: border-box; 
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --primary-color: #6a5acd; /* Púrpura */
+    --google-blue: #4285F4;
+    --background-blur: linear-gradient(135deg, #e0f7fa, #bbdefb, #e1bee7); /* Gradiente para el fondo */
+    --card-bg: white;
+}
+
+/* ------------------------------------------- */
+/* 2. Estilos del Contenedor Principal (Fondo) */
+/* ------------------------------------------- */
+body {
+    background: var(--background-blur);
+    display: flex;
+    justify-content: center; /* Centrado horizontal */
+    align-items: center;     /* Centrado vertical */
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* ------------------------------------------- */
+/* 3. Estilos de la Tarjeta de Login */
+/* ------------------------------------------- */
+.login-card {
+    /* MODELO DE CAJA: Dimensiones y Margen/Relleno */
+    width: 100%;
+    max-width: 400px; /* Ancho máximo para el efecto centrado */
+    background-color: var(--card-bg);
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    
+    /* El relleno (padding) es esencial para el espacio interno */
+    padding: 30px; 
+    
+    /* El margen (margin) automático centraría el bloque si no usamos flexbox en el body */
+    margin: auto; 
+}
+
+/* ------------------------------------------- */
+/* 4. Encabezado y Enlaces */
+/* ------------------------------------------- */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* MODELO DE CAJA: Margen inferior para separar del contenido */
+    margin-bottom: 25px; 
+}
+
+.back-link {
+    color: #6c757d;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.logo {
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--primary-color);
+}
+
+/* ------------------------------------------- */
+/* 5. Contenido del Formulario */
+/* ------------------------------------------- */
+.form-content h2 {
+    font-size: 24px;
+    font-weight: 600;
+    text-align: center;
+    color: #333;
+    /* MODELO DE CAJA: Margen inferior */
+    margin-bottom: 5px; 
+}
+
+.form-content p {
+    text-align: center;
+    color: #6c757d;
+    font-size: 14px;
+    /* MODELO DE CAJA: Margen inferior para separar de los inputs */
+    margin-bottom: 30px; 
+}
+
+/* ------------------------------------------- */
+/* 6. Inputs y Contraseña */
+/* ------------------------------------------- */
+.input-field {
+    /* MODELO DE CAJA: Ancho y Relleno/Borde */
+    width: 100%;
+    padding: 12px 15px; /* Relleno interno */
+    margin-bottom: 15px; /* Margen externo para separar */
+    border: 1px solid #e9ecef;
+    border-radius: 8px;
+    font-size: 16px;
+    color: #495057;
+    outline: none;
+}
+
+.password-container {
+    position: relative;
+    /* MODELO DE CAJA: Margen inferior para separar de la fila de opciones */
+    margin-bottom: 10px; 
+}
+
+.password-input {
+    margin-bottom: 0; /* Anula el margen del input-field para el container */
+}
+
+.eye-icon {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    color: #adb5bd;
+}
+
+/* ------------------------------------------- */
+/* 7. Opciones y Botones */
+/* ------------------------------------------- */
+.options-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+    /* MODELO DE CAJA: Margen inferior para separar del botón principal */
+    margin-bottom: 20px; 
+}
+
+.forgot-password {
+    color: var(--primary-color);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.sign-in-btn {
+    /* MODELO DE CAJA: Relleno, Borde, Margen */
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: none;
+    border-radius: 8px;
+    background-color: var(--primary-color);
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.google-btn {
+    /* Modelo de Caja: Similar al Sign-In */
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 25px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background-color: var(--card-bg);
+    color: #333;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: border-color 0.3s;
+}
+
+.google-logo {
+    /* Modelo de Caja: Dimensiones y Margen */
+    width: 20px;
+    height: 20px;
+    margin-right: 10px; /* Separación del texto */
+}
+
+/* ------------------------------------------- */
+/* 8. Prompt de Registro */
+/* ------------------------------------------- */
+.signup-prompt {
+    text-align: center;
+    font-size: 14px;
+    color: #6c757d;
+}
+
+.signup-link {
+    color: var(--primary-color);
+    text-decoration: none;
+    font-weight: 600;
+}
